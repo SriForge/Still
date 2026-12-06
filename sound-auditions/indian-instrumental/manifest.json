@@ -1,0 +1,26 @@
+[
+  {
+    "file": "01-bansuri-dawn.wav",
+    "title": "Bansuri Dawn",
+    "duration_seconds": 10.5,
+    "type": "original synthesized instrument-inspired sketch",
+    "peak_dbfs": -12.39,
+    "rms_dbfs": -21.0
+  },
+  {
+    "file": "02-santoor-courtyard.wav",
+    "title": "Santoor Courtyard",
+    "duration_seconds": 10.0,
+    "type": "original synthesized instrument-inspired sketch",
+    "peak_dbfs": -8.4,
+    "rms_dbfs": -21.0
+  },
+  {
+    "file": "03-veena-evening.wav",
+    "title": "Veena Evening",
+    "duration_seconds": 11.5,
+    "type": "original synthesized instrument-inspired sketch",
+    "peak_dbfs": -10.41,
+    "rms_dbfs": -21.0
+  }
+]

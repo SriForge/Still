@@ -1,0 +1,42 @@
+[
+  {
+    "file": "01-soft-bloom.wav",
+    "name": "Soft Bloom",
+    "duration": 2.6,
+    "peak_dbfs": -10.87,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "file": "02-woodland.wav",
+    "name": "Woodland",
+    "duration": 1.8,
+    "peak_dbfs": -9.74,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "file": "03-moon-bowl.wav",
+    "name": "Moon Bowl",
+    "duration": 3.6,
+    "peak_dbfs": -12.76,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "file": "04-glass-light.wav",
+    "name": "Glass Light",
+    "duration": 2.7,
+    "peak_dbfs": -10.81,
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  {
+    "file": "05-warm-resolve.wav",
+    "name": "Warm Resolve",
+    "duration": 2.8,
+    "peak_dbfs": -10.69,
+    "sample_rate": 44100,
+    "channels": 2
+  }
+]
